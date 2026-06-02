@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agropecuária Sustentável</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Nunito:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            rose: { baby: '#f8d7e0', light: '#fce8ee', dark: '#e8a8b8', deep: '#d4849a' },
+            forest: { DEFAULT: '#2d5016', light: '#4a7c28' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-heading { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Nunito', sans-serif; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-up { animation: fadeUp 0.8s ease forwards; }
+    .animate-delay-1 { animation-delay: 0.2s; opacity: 0; }
+    .animate-delay-2 { animation-delay: 0.4s; opacity: 0; }
+    .animate-delay-3 { animation-delay: 0.6s; opacity: 0; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ <script src="/_sdk/telemetry_sdk.js"></script></head>
+ <body class="h-full font-body bg-rose-light text-gray-800">
+  <div id="app" class="w-full h-full overflow-auto"><!-- Nav -->
+   <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-rose-baby">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+     <div class="flex items-center gap-2"><span class="text-2xl">🌱</span> <span id="nav-title" class="font-heading font-bold text-xl text-forest">Agropecuária Sustentável</span>
+     </div>
+     <div class="hidden md:flex gap-6 text-sm font-semibold text-gray-600"><a href="#sobre" class="hover:text-forest transition">Sobre</a> <a href="#pilares" class="hover:text-forest transition">Pilares</a> <a href="#producao" class="hover:text-forest transition">Produção Animal</a> <a href="#contato" class="hover:text-forest transition">Contato</a>
+     </div>
+    </div>
+   </nav><!-- Hero -->
+   <header class="relative bg-gradient-to-br from-rose-baby via-rose-light to-white py-24 px-6 text-center overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+     <div class="absolute top-10 left-10 w-40 h-40 bg-forest rounded-full blur-3xl"></div>
+     <div class="absolute bottom-10 right-10 w-60 h-60 bg-rose-deep rounded-full blur-3xl"></div>
+    </div>
+    <div class="relative max-w-4xl mx-auto"><span class="text-6xl mb-4 block animate-fade-up">🐄</span>
+     <h1 id="hero-heading" class="font-heading text-4xl md:text-5xl font-bold text-forest mb-4 animate-fade-up animate-delay-1">Agro Forte, Futuro Sustentável</h1>
+     <p id="hero-subtitle" class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto animate-fade-up animate-delay-2">Equilíbrio entre produção e meio ambiente</p><a href="#producao" class="inline-block mt-8 bg-forest text-white px-8 py-3 rounded-full font-semibold hover:bg-forest-light transition animate-fade-up animate-delay-3">Conheça nossos métodos</a>
+    </div>
+   </header><!-- Sobre -->
+   <section id="sobre" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+     <div>
+      <h2 class="font-heading text-3xl font-bold text-forest mb-4">Produção responsável para um futuro melhor</h2>
+      <p class="text-gray-600 leading-relaxed mb-4">Acreditamos que é possível produzir alimentos de origem animal com respeito ao meio ambiente, garantindo o bem-estar dos animais e a sustentabilidade dos recursos naturais para as próximas gerações.</p>
+      <p class="text-gray-600 leading-relaxed">Nossa abordagem integra técnicas modernas de manejo com práticas ancestrais de conservação, criando um sistema produtivo que regenera o solo, preserva a água e mantém a biodiversidade.</p>
+     </div>
+     <div class="bg-white rounded-2xl p-8 shadow-lg border border-rose-baby text-center">
+      <div class="grid grid-cols-2 gap-6">
+       <div class="p-4">
+        <span class="text-3xl block mb-2">🐂</span><span class="font-bold text-forest text-2xl">2.500+</span>
+        <p class="text-sm text-gray-500">Animais manejados</p>
+       </div>
+       <div class="p-4">
+        <span class="text-3xl block mb-2">🌳</span><span class="font-bold text-forest text-2xl">500ha</span>
+        <p class="text-sm text-gray-500">Área preservada</p>
+       </div>
+       <div class="p-4">
+        <span class="text-3xl block mb-2">💧</span><span class="font-bold text-forest text-2xl">40%</span>
+        <p class="text-sm text-gray-500">Menos uso de água</p>
+       </div>
+       <div class="p-4">
+        <span class="text-3xl block mb-2">♻️</span><span class="font-bold text-forest text-2xl">Zero</span>
+        <p class="text-sm text-gray-500">Resíduos descartados</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Pilares -->
+   <section id="pilares" class="py-20 px-6 bg-white">
+    <div class="max-w-5xl mx-auto text-center mb-12">
+     <h2 class="font-heading text-3xl font-bold text-forest mb-3">Nossos Pilares</h2>
+     <p class="text-gray-500">Princípios que guiam nossa produção sustentável</p>
+    </div>
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+     <div class="bg-rose-light rounded-2xl p-8 text-center hover:shadow-lg transition hover:-translate-y-1"><span class="text-4xl block mb-4">🌿</span>
+      <h3 class="font-heading font-bold text-lg text-forest mb-2">Bem-Estar Animal</h3>
+      <p class="text-sm text-gray-600">Criação em pastagens livres com alimentação natural, sem confinamento excessivo e com acompanhamento veterinário constante.</p>
+     </div>
+     <div class="bg-rose-light rounded-2xl p-8 text-center hover:shadow-lg transition hover:-translate-y-1"><span class="text-4xl block mb-4">🔄</span>
+      <h3 class="font-heading font-bold text-lg text-forest mb-2">Economia Circular</h3>
+      <p class="text-sm text-gray-600">Todo resíduo da produção é reaproveitado como fertilizante orgânico, gerando energia através de biodigestores.</p>
+     </div>
+     <div class="bg-rose-light rounded-2xl p-8 text-center hover:shadow-lg transition hover:-translate-y-1"><span class="text-4xl block mb-4">🌎</span>
+      <h3 class="font-heading font-bold text-lg text-forest mb-2">Pegada Zero</h3>
+      <p class="text-sm text-gray-600">Compensação total de carbono através de reflorestamento e integração lavoura-pecuária-floresta (ILPF).</p>
+     </div>
+    </div>
+   </section><!-- Produção Animal -->
+   <section id="producao" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center mb-12">
+     <h2 class="font-heading text-3xl font-bold text-forest mb-3">Produção Animal Sustentável</h2>
+     <p class="text-gray-500">Nossas práticas garantem qualidade e respeito</p>
+    </div>
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+     <div class="bg-white rounded-2xl p-6 border border-rose-baby shadow-sm flex gap-4 items-start hover:shadow-md transition"><span class="text-3xl">🐄</span>
+      <div>
+       <h4 class="font-bold text-forest mb-1">Bovinocultura de Corte</h4>
+       <p class="text-sm text-gray-600">Criação extensiva em pastagens rotacionadas, com suplementação mineral natural e abate humanitário certificado.</p>
+      </div>
+     </div>
+     <div class="bg-white rounded-2xl p-6 border border-rose-baby shadow-sm flex gap-4 items-start hover:shadow-md transition"><span class="text-3xl">🥛</span>
+      <div>
+       <h4 class="font-bold text-forest mb-1">Pecuária Leiteira</h4>
+       <p class="text-sm text-gray-600">Vacas criadas a pasto com ordenha mecanizada e higienizada, garantindo leite de alta qualidade sem hormônios artificiais.</p>
+      </div>
+     </div>
+     <div class="bg-white rounded-2xl p-6 border border-rose-baby shadow-sm flex gap-4 items-start hover:shadow-md transition"><span class="text-3xl">🐔</span>
+      <div>
+       <h4 class="font-bold text-forest mb-1">Avicultura Livre</h4>
+       <p class="text-sm text-gray-600">Aves criadas em sistema free-range com acesso a áreas externas, alimentação orgânica e sem uso de antibióticos preventivos.</p>
+      </div>
+     </div>
+     <div class="bg-white rounded-2xl p-6 border border-rose-baby shadow-sm flex gap-4 items-start hover:shadow-md transition"><span class="text-3xl">🐟</span>
+      <div>
+       <h4 class="font-bold text-forest mb-1">Piscicultura Integrada</h4>
+       <p class="text-sm text-gray-600">Tanques integrados com sistemas agroflorestais, água recirculada e alimentação à base de insumos regionais.</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- CTA -->
+   <section class="py-16 px-6 bg-gradient-to-r from-rose-baby to-rose-dark text-center">
+    <div class="max-w-3xl mx-auto">
+     <h2 class="font-heading text-3xl font-bold text-forest mb-4">Juntos por um agro mais sustentável</h2>
+     <p class="text-gray-700 mb-8">A produção animal e a preservação ambiental caminham lado a lado quando há compromisso e inovação.</p>
+    </div>
+   </section><!-- Footer -->
+   <footer id="contato" class="bg-forest text-white py-12 px-6">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+     <div><span class="font-heading font-bold text-lg">🌱 Agropecuária Sustentável</span>
+      <p class="text-sm text-green-200 mt-2">Produzindo com responsabilidade para alimentar o futuro.</p>
+     </div>
+     <div>
+      <h4 class="font-bold mb-2">Navegação</h4>
+      <div class="flex flex-col gap-1 text-sm text-green-200"><a href="#sobre" class="hover:text-white transition">Sobre</a> <a href="#pilares" class="hover:text-white transition">Pilares</a> <a href="#producao" class="hover:text-white transition">Produção Animal</a>
+      </div>
+     </div>
+     <div>
+      <h4 class="font-bold mb-2">Contato</h4>
+      <p class="text-sm text-green-200">contato@agrosustentavel.com.br</p>
+      <p class="text-sm text-green-200">(00) 00000-0000</p>
+     </div>
+    </div>
+    <div class="max-w-5xl mx-auto mt-8 pt-6 border-t border-green-800 text-center text-xs text-green-300">
+     © 2024 Agropecuária Sustentável. Todos os direitos reservados.
+    </div>
+   </footer>
+  </div>
+  <script>
+  const defaultConfig = {
+    site_title: 'Agropecuária Sustentável',
+    hero_heading: 'Agro Forte, Futuro Sustentável',
+    hero_subtitle: 'Equilíbrio entre produção e meio ambiente',
+    background_color: '#fce8ee',
+    surface_color: '#ffffff',
+    text_color: '#374151',
+    primary_action_color: '#2d5016',
+    secondary_action_color: '#d4849a',
+    font_family: 'Playfair Display',
+    font_size: 16
+  };
+
+  window.elementSdk.init({
+    defaultConfig,
+    onConfigChange: async (config) => {
+      const c = { ...defaultConfig, ...config };
+      document.getElementById('nav-title').textContent = c.site_title;
+      document.getElementById('hero-heading').textContent = c.hero_heading;
+      document.getElementById('hero-subtitle').textContent = c.hero_subtitle;
+
+      document.body.style.backgroundColor = c.background_color;
+      document.querySelectorAll('.bg-white, [class*="bg-white"]').forEach(el => {
+        el.style.backgroundColor = c.surface_color;
+      });
+      document.body.style.color = c.text_color;
+
+      const fontStack = `${c.font_family}, serif`;
+      document.querySelectorAll('.font-heading').forEach(el => el.style.fontFamily = fontStack);
+      document.body.style.fontFamily = `Nunito, ${c.font_family}, sans-serif`;
+
+      const base = c.font_size;
+      document.querySelectorAll('h1').forEach(el => el.style.fontSize = `${base * 2.8}px`);
+      document.querySelectorAll('h2').forEach(el => el.style.fontSize = `${base * 1.8}px`);
+      document.querySelectorAll('p').forEach(el => el.style.fontSize = `${base}px`);
+    },
+    mapToCapabilities: (config) => {
+      const c = { ...defaultConfig, ...config };
+      const makeColor = (key) => ({
+        get: () => c[key] || defaultConfig[key],
+        set: (v) => { c[key] = v; window.elementSdk.setConfig({ [key]: v }); }
+      });
+      return {
+        recolorables: [
+          makeColor('background_color'),
+          makeColor('surface_color'),
+          makeColor('text_color'),
+          makeColor('primary_action_color'),
+          makeColor('secondary_action_color')
+        ],
+        borderables: [],
+        fontEditable: {
+          get: () => c.font_family || defaultConfig.font_family,
+          set: (v) => { c.font_family = v; window.elementSdk.setConfig({ font_family: v }); }
+        },
+        fontSizeable: {
+          get: () => c.font_size || defaultConfig.font_size,
+          set: (v) => { c.font_size = v; window.elementSdk.setConfig({ font_size: v }); }
+        }
+      };
+    },
+    mapToEditPanelValues: (config) => {
+      const c = { ...defaultConfig, ...config };
+      return new Map([
+        ['site_title', c.site_title],
+        ['hero_heading', c.hero_heading],
+        ['hero_subtitle', c.hero_subtitle]
+      ]);
+    }
+  });
+
+  lucide.createIcons();
+</script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a05724076887011a',t:'MTc4MDQxMDQ2Ng=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
